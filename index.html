@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Protest+Riot&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>May I Court You?</title>
+  </head>
+  <body>
+    <main class="container" id="container">
+      <img class="cat-img" src="img/cat-0.jpg" alt="Picture of a cat" />
+      <p class="title">May I Court You?</p>
+      <div class="buttons" id="buttons">
+        <button type="button" class="btn btn--yes" id="yesBtn">Yes</button>
+        <button type="button" class="btn btn--no" id="noBtn">No</button>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </main>
+
+    <!-- Letter Modal -->
+    <div id="letterModal" class="modal" aria-hidden="true">
+      <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+        <button id="closeModal" class="close" aria-label="Close">×</button>
+        <article class="letter">
+          <h2 id="letterTitle">My Dear</h2>
+          <p id="letterBody">
+Hii pretty I know ive confessed once before, but I dont think it counts since I was abit drunk. I've wanted to ask you this question for a long time now. May i court you? Ive liked you since the start of grade 8 and till now. Ever since like we started talking I really loved your humor and like ang fun mo kausap. I know I'm telling you this at a weird time cuz like legit who tf does this at this time bro like tf, anyways like let me ligaw you legit cuz like im so cool mhm mhm. I may not be the best boy, but i promise ill treat you the best i can (bars). EBAHAHAHAH tangina ang unserious ko pero seseryosohin kita owshi (bars) BWHAHAHAHA gago ayoko na ang corny na wala na. Ano paba sabihin ko legit hindi pero like legit astig ka tas astig ako edi ano meant to be diba kasi were wideraly the same diba diba mag agree ka legit. BRO SHEHJWAHBSNS wara nako masabi legit like this speechless kasi ako kasi ang ganda mo diba (bars). Ok lock in na pero like ill buy you gifts and stuff pero like im broke so idk, and ill listen to you yap about anything ill stop drinking nd stuff. Lowkey never ko na isip na magiging crush kita to the point na maga 2 years na kitang crush. I mean if like you cant decide yet i can wait, and if ayaw mo edi wag tatampo ako sige djok ikaw bahala kung iaccept mo o nde. No matter what your answer is ill still love you and im glad i met you. Bro antagal koto cinode LOVE YOUUUUU GRGRGRGR
+          </p>
+          <p class="signature">— teyoastig</p>
+        </article>
+      </div>
+    </div>
+
+    <!-- EmailJS (optional client-only method) -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
